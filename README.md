@@ -14,7 +14,6 @@ pentagram.com's structure, Nina's materials:
 | One plain sans at a few sizes (16 / 32 / 52px) | Montserrat 500/400 (Gotham stand-in) at 16 / 19 / 32 / 64 / 120px |
 | Full-width dark section for News | The Human Advantage™ on electric blue; Ideas & Perspectives on ink |
 | Project page: big title, full-bleed image, 32px paragraphs, Client/Sector list | Detail pages: title, full-bleed image, large reading text, image sequence, meta list, Related |
-| Sticky “We design ___ for ___” pill | Sticky “Let’s talk about ___ →” pill: a real form that opens Contact with that enquiry type already selected |
 
 Playfair is used only for Nina's own voice: her name, her quotes and the book title. Blue is used only for one full band per page, the logo, and hover/focus states. Speaking is a dark page from top to bottom; Advisory has blue bands; *The Home Within* has its title in Playfair, so the two offerings never look alike.
 

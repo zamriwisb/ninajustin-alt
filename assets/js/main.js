@@ -9,15 +9,11 @@
   var section = document.body.getAttribute('data-nav');
   if (section) document.querySelectorAll('[data-nav-link="' + section + '"]').forEach(function (a) { a.setAttribute('aria-current', 'page'); });
 
-  /* Header hides on scroll down, returns on scroll up; the talk pill shows once past the first screen */
-  var hd = document.querySelector('.hd'), pill = document.querySelector('.pill'), ft = document.querySelector('.ft'), lastY = 0;
+  /* Header hides on scroll down, returns on scroll up */
+  var hd = document.querySelector('.hd'), lastY = 0;
   function onScroll() {
-    var y = window.scrollY, vh = window.innerHeight;
+    var y = window.scrollY;
     if (hd) hd.classList.toggle('is-hidden', y > 320 && y > lastY && !document.body.classList.contains('menu-open'));
-    if (pill) {
-      var nearFoot = ft && ft.getBoundingClientRect().top < vh * 0.9;
-      pill.classList.toggle('is-on', y > vh * 0.6 && !nearFoot);
-    }
     lastY = y;
   }
   onScroll();
