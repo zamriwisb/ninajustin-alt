@@ -43,7 +43,7 @@
         if (!img || img.complete) show(); else { img.addEventListener('load', show, { once: true }); img.addEventListener('error', show, { once: true }); }
         io.unobserve(el);
       });
-    }, { rootMargin: '0px 0px 10% 0px' });
+    }, { rootMargin: '0px 0px 25% 0px' });
     fades.forEach(function (el) { io.observe(el); });
   } else fades.forEach(function (el) { el.classList.add('in'); });
 
@@ -63,10 +63,19 @@
     if (n) el.style.setProperty('--rv-d', (n * 0.08) + 's');
   });
   if ('IntersectionObserver' in window && !reduced) {
+    // Reveal slightly before an element enters, and never leave anything
+    // above the viewport hidden (fast scrolls, anchor jumps, back button).
+    var showAbove = function () {
+      var h = window.innerHeight;
+      rvEls.forEach(function (el) {
+        if (!el.classList.contains('in') && el.getBoundingClientRect().top < h) { el.classList.add('in'); rio.unobserve(el); }
+      });
+    };
     var rio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); rio.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -8% 0px' });
+      if (entries.some(function (en) { return en.isIntersecting; })) showAbove();
+    }, { rootMargin: '0px 0px 15% 0px' });
     rvEls.forEach(function (el) { rio.observe(el); });
+    var st; window.addEventListener('scroll', function () { clearTimeout(st); st = setTimeout(showAbove, 120); }, { passive: true });
   } else rvEls.forEach(function (el) { el.classList.add('in'); });
 
   /* Home hero: featured work rotates, like Pentagram's front page */

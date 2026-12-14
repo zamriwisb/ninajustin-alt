@@ -202,7 +202,8 @@ img.r-43 { aspect-ratio: 4 / 3; } img.r-1 { aspect-ratio: 1; } img.r-34 { aspect
 .intro__foot { grid-column: 4 / 10; display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: baseline; color: var(--grey); }
 .intro__foot p { max-width: 44ch; }
 .intro__foot .go { color: var(--ink); }
-@media (max-width: 760px) { .intro__name, .intro__text, .intro__foot { grid-column: 1 / -1; } }
+.intro__cta { grid-column: 4 / 13; display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 760px) { .intro__name, .intro__text, .intro__foot, .intro__cta { grid-column: 1 / -1; } }
 
 /* ---------- Tiles: image + black title + grey line ---------- */
 .tile { display: block; }
@@ -522,7 +523,6 @@ img.r-43 { aspect-ratio: 4 / 3; } img.r-1 { aspect-ratio: 1; } img.r-34 { aspect
 .ft__legal ul { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .ft__legal a:hover, .ft__legal button:hover { color: var(--ink); }
 .ft__legal button { font-size: inherit; color: inherit; }
-.ft__proto { padding-bottom: 28px; color: var(--grey); font-size: var(--f-small); }
 @media (max-width: 960px) {
   .ft__grid { grid-template-columns: 1fr 1fr 1fr; }
   .ft__brand, .ft__news { grid-column: 1 / -1; }
@@ -557,11 +557,11 @@ img.r-43 { aspect-ratio: 4 / 3; } img.r-1 { aspect-ratio: 1; } img.r-34 { aspect
 
 /* ---------- Motion: content rises in, images settle from a slight zoom ---------- */
 .js .fade { overflow: hidden; }
-.js .fade img { opacity: 0; transform: scale(1.06); transition: opacity .9s var(--ease), transform 1.6s var(--ease); }
+.js .fade img { opacity: 0; transform: scale(1.06); transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
 .js .fade.in img { opacity: 1; transform: none; }
 .js .tile:hover .fade.in img { transform: scale(1.025); }
 /* .rv is added by main.js to text blocks and tiles; --rv-d staggers siblings */
-.js .rv { opacity: 0; transform: translateY(26px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--rv-d, 0s); }
+.js .rv { opacity: 0; transform: translateY(16px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: var(--rv-d, 0s); }
 .js .rv.in { opacity: 1; transform: none; }
 .leaving body { opacity: 0; transition: opacity .25s; }
 
