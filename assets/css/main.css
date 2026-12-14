@@ -156,6 +156,10 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .hero__slide:hover .hero__txt b { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .hero__cap { position: absolute; right: var(--m); bottom: clamp(20px, 3vw, 36px); z-index: 3; }
 @media (max-width: 640px) {
+  /* Phones: a 4:5 frame instead of a full screen, so landscape slides aren't cropped to a sliver
+     and the caption + controls sit inside the first view with the intro peeking below */
+  .hero { height: auto; aspect-ratio: 4 / 5; min-height: 460px; max-height: calc(100svh - var(--hd)); }
+  .hero__slide::after { inset: 35% 0 0; background: linear-gradient(transparent, rgb(20 16 18 / .65)); }
   .hero__txt { right: var(--m); bottom: 64px; }
   .hero__cap { left: var(--m); }
 }
