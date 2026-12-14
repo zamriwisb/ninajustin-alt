@@ -1,0 +1,88 @@
+<footer class="ft">
+  <div class="w">
+    <a class="ft__build" href="{{root}}contact">
+      <span class="ft__q">What are you building next?</span>
+      <span class="ft__big">A business. An idea. A new direction.</span>
+      <span class="go">Let’s talk</span>
+    </a>
+    <div class="ft__grid">
+      <div class="ft__brand">
+        <a href="{{root}}" aria-label="Nina Aziz Justin, home">{{logo}}</a>
+        <p>Business, human progress and change.<br>The Human Advantage™</p>
+      </div>
+      <div>
+        <h2>Work</h2>
+        <ul>
+          <li><a href="{{root}}strategic-advisory">Strategic Advisory</a></li>
+          <li><a href="{{root}}speaking">Speaking</a></li>
+          <li><a href="{{root}}books-writing">Books &amp; Writing</a></li>
+          <li><a href="{{root}}the-human-advantage">The Human Advantage™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="{{root}}about">About</a></li>
+          <li><a href="{{root}}biography">Biography</a></li>
+          <li><a href="{{root}}ideas">Ideas &amp; Perspectives</a></li>
+          <li><a href="{{root}}the-home-within#reviews">Review | The Home Within</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="{{root}}contact">Contact</a></li>
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="ft__news">
+        <h2>Notes from between worlds</h2>
+        <form class="news" novalidate>
+          <label class="vh" for="nl-email">Email address</label>
+          <input id="nl-email" type="email" placeholder="Your email" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe"></button>
+        </form>
+        <p class="news__note">Occasional ideas on business, humanity and what comes next.</p>
+      </div>
+    </div>
+    <div class="ft__legal">
+      <p>© <span data-year>2026</span> Nina Aziz Justin · <span class="todo">Business registration to supply</span></p>
+      <ul>
+        <li><a href="{{root}}legal-notice">Legal Notice / Imprint</a></li>
+        <li><a href="{{root}}privacy-policy">Privacy Policy</a></li>
+        <li><a href="{{root}}cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" data-cookie-open>Cookie preferences</button></li>
+      </ul>
+    </div>
+    <p class="ft__proto">Prototype · design B, “The Studio” · yellow tags mark content still to be supplied</p>
+  </div>
+</footer>
+<form class="pill" action="{{root}}contact" method="get" aria-label="Start a conversation">
+  <label for="pill-type">Let’s talk about</label>
+  <select id="pill-type" name="type">
+    <option value="advisory">strategic advisory</option>
+    <option value="speaking">a speaking invitation</option>
+    <option value="book">The Home Within</option>
+    <option value="media">media &amp; press</option>
+    <option value="other">something else</option>
+  </select>
+  <button type="submit" aria-label="Go to the contact form"></button>
+</form>
+<div class="cookie" role="dialog" aria-modal="false" aria-labelledby="cookie-title">
+  <h2 id="cookie-title">A note on cookies</h2>
+  <p>We use necessary cookies to run this site. With your permission we’d also use analytics and load embedded media (YouTube, maps). <a href="{{root}}cookie-policy">Cookie Policy</a></p>
+  <div class="cookie__prefs">
+    <label class="cookie__pref"><span>Necessary<small>Required for the site to work.</small></span><input type="checkbox" checked disabled></label>
+    <label class="cookie__pref"><span>Analytics<small>Helps us understand what people read.</small></span><input type="checkbox" name="analytics"></label>
+    <label class="cookie__pref"><span>Embedded media<small>YouTube videos and maps from third parties.</small></span><input type="checkbox" name="media"></label>
+  </div>
+  <div class="cookie__actions">
+    <button type="button" data-cookie="prefs">Customise</button>
+    <button type="button" data-cookie="reject">Reject all</button>
+    <button type="button" class="primary" data-cookie="accept">Accept all</button>
+  </div>
+  <div class="cookie__actions cookie__save"><button type="button" class="primary" data-cookie="save">Save my choices</button></div>
+</div>
+<script src="{{root}}assets/js/main.js" defer></script>
